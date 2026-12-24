@@ -1,0 +1,85 @@
+HINWEISE FÜR DIE REDAKTION
+
+Schutz der Daten
+Auf den Seiten, im Suchindex und in den neu gesetzten PDFs stehen keine
+Kontostände, Buchungsbeträge oder Gebühren der alten Veranstaltungen.
+Die Website enthält weiterhin die öffentliche Vereinsanschrift, das
+Register und Kontaktangaben im Umfang der Vereinsseiten. Prüft die
+Vertretungsangaben im Impressum, die Aktualität der Transparenzangaben
+und die Hinweise zum Datenschutz für die tatsächliche Hostingumgebung.
+
+Die neun verlinkten Originaldokumente sind öffentlich. Die Verlinkung
+bietet keine Zugriffsbegrenzung. Originale können über externe
+Suchmaschinen oder direkte Links gefunden werden. Bei künftig
+vertraulichen Unterlagen nur eine freigegebene, redigierte Fassung online
+lassen oder den Zugriff am Server beschränken.
+
+Beim Umzug von WordPress müssen die bisherigen PDF-Pfade auf dem Server
+unter /9/ erhalten bleiben oder auf freigegebene Kopien weiterleiten.
+Sie stehen in QUELLEN-UND-ZIELE.csv. Alle neun URLs lieferten bei der
+Prüfung eine PDF-Datei. Diese Prüfung ist keine inhaltliche Freigabe.
+
+Diese früheren lokalen Kopien fehlen absichtlich in dieser Fassung.
+Wenn eine Vorgängerversion veröffentlicht war, prüft dieselben Pfade auf
+dem Webserver und in der veröffentlichten GitHub-Fassung.
+
+• assets/lerncafe-2026.webp
+• dokumente/bericht-2019-2021.pdf
+• dokumente/bericht-2022-2023.pdf
+• dokumente/finanzen-2021.pdf
+• dokumente/finanzen-2022.pdf
+• dokumente/finanzen-2024.pdf
+• dokumente/freistellung-2025.pdf
+• dokumente/mentoring-handbuch.pdf
+• dokumente/satzung.pdf
+• dokumente/taetigkeit-2024.pdf
+
+Eine alte ZIP, alte Vorschauen oder öffentliche Kopien früherer Plakate
+können ebenfalls frühere Angaben enthalten. Bei einer Aktualisierung
+müssen die HTML-Dateien, die Suchdaten, alle Bilder und PDFs gemeinsam
+ersetzt werden. Auch Cache und ältere Veröffentlichungen kontrollieren.
+
+Bilder und Redaktion
+Die Motive sind KI-generierte Symbolbilder, keine Aufnahmen realer
+Veranstaltungen. Bildauswahl und Bildunterschriften so beibehalten, dass
+die Fotos nicht als Nachweise für konkrete Personen missverstanden werden.
+Das Lerncafé ist 2026 abgeschlossen. Der neue Projektrückblick ersetzt
+den früheren Flyer mit Teilnahmeaufforderung. Die Spiele bleiben erhalten.
+Alte öffentliche Flyer-Kopien prüfen und als Archiv kennzeichnen.
+Ausführliche Treffpunkte, Reisedaten, private Zugänge und alte Preise
+wurden aus den neu gestalteten Materialien entfernt. Die Berichte sind
+Lesefassungen. Die unveränderten Originale sind extern zugänglich.
+
+Pflege
+Startseitentexte in texte.js und index.html aktualisieren, Navigation
+in navigator.js. suche.js nur aus freigegebenen Texten neu aufbauen.
+Für Lerncafé und Angebotsfinder zusätzlich lerncafe.html, lerncafe.js,
+finder.js und cafe.css prüfen. Die Darstellung der Fotostrecken liegt
+in seiten.css. Das Plakatarchiv nutzt veranstaltungen.html, galerie.js
+und die Dateien in plakate. Neue Fotos vor Veröffentlichung prüfen.
+
+Prüfung
+Die aktualisierte Fassung wurde statisch auf lokale Pfade, HTML-Struktur,
+JavaScript-Syntax, die Lerncafé-Änderungen und PDF-Lesbarkeit geprüft.
+Die lokale Browser-Vorschau ist nicht verfügbar; vor der Veröffentlichung
+auf Smartphone und Desktop testen.
+
+Externe Empfehlungen und Aktualität
+Keine neuen Partnerschaften oder Kooperationen behaupten; keine Logos
+externer Organisationen verwenden. Die externen Empfehlungen wurden anhand öffentlicher Anbieterseiten
+am 24.12.2026 recherchiert. Sie stehen ausschließlich in passenden
+Unterseiten. Externe Links öffnen erst beim Anklicken.
+
+Monatlich die Originalseiten prüfen, zusätzlich vor jedem neuen Termin.
+LINKCHECK.py listet auf Wunsch antwortende URLs und etwaige Fehler auf.
+Ein HTTP-Erfolg bestätigt keinen Termin oder eine freie Teilnahme. Daten
+in den zugehörigen externen HTML-Bereichen und EXTERNE-EMPFEHLUNGEN.csv pflegen.
+Neue Termine nur nach Bestätigung durch den Veranstalter veröffentlichen.
+Das datierte Talentsichtungs-Element wandert nach dem Datum automatisch
+in die Einblicke. Für zukünftige Termine konkrete Veranstalterseiten
+und Teilnahmebedingungen überprüfen; keine Veranstaltungszusage erfinden.
+Ideen-Nachrichten werden nicht auf einem Server gespeichert; nur über
+die bewusst vom Nutzer verwendete E-Mail bzw. Instagram-Kontaktaufnahme.
+
+Die Berlin-Karte und empfehlungen.js sind nicht mehr Bestandteil der Website.
+Neue Fotos zeigen fiktive Jugendliche und sind KI-generierte Symbolbilder.

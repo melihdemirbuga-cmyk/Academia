@@ -1,0 +1,40 @@
+ACADEMIA BERLIN e.V.
+Magazin-Fassung – Bildvielfalt / 24. Dezember 2026
+
+ÖFFNEN
+Entpacke das ZIP vollständig. Öffne webseite/index.html in einem aktuellen
+Browser mit JavaScript. Der Angebotsfinder, die Lerncafé-Aufgaben, das
+Bildmenü, Zukunftswegweiser, Ideen-Nachrichtenentwurf, Plakatgalerie sind für lokale Nutzung ausgelegt. Für die neun externen Original-PDFs, Empfehlungen und Instagram wird eine Internetverbindung benötigt.
+
+INHALTE
+• 36 weitere KI-Symbolbilder für diese Bildfassung. Die Motive zeigen fiktive Szenen ohne
+  erkennbare Gesichter. Das Vereinslogo ist unverändert.
+• Artikel und Archiv beruhen auf den Vereinsseiten, den Vereinsberichten
+  sowie den direkt von Academia bereitgestellten Flyern und Angaben.
+• Achtzehn Plakate im Archiv, ein abgeschlossener Lerncafé-Projektrückblick und drei
+  redaktionelle Bereichsberichte. Die örtlichen PDFs findest du in den
+  Unterordnern dokumente und plakate.
+• Originalberichte, Finanzdokumente, Satzung und Handbuch sind direkt
+  auf academiaberlin.de verlinkt. Sie gehören nicht zum ZIP.
+• Die Startseite und der Angebotsfinder bieten Deutsch, Englisch und
+  Türkisch. Die Unterseiten und Dokumente sind deutsch.
+
+VERÖFFENTLICHUNG
+Nutze nur den Inhalt von webseite. index.html, weitere HTML-Dateien,
+CSS und JavaScript gehören zusammen mit assets, dokumente und plakate
+auf dieselbe Ebene. Quellzuordnung und Redaktion bleiben intern.
+
+Für ein bestehendes GitHub-Projekt zuerst einen eigenen Branch verwenden.
+Vergleiche den veröffentlichten Dateibaum mit diesem Paket. Ein Upload
+überschreibt gleichnamige Dateien, entfernt aber keine alten Dateien.
+Die im Redaktionstext genannten alten Kopien gezielt prüfen und aus
+der veröffentlichten Fassung entfernen. Fremde Dateien und die
+Original-URLs des Vereins erhalten. Nach dem Wechsel die Website und
+die Downloadlinks auf einem Smartphone und am Rechner testen.
+
+Die Berlin-Karte wurde vollständig entfernt. Wenn sie bereits veröffentlicht
+war, berlin-wegweiser.html und empfehlungen.js im Repository gezielt löschen.
+Neue generierte Symbolbilder in assets sind keine Aufnahmen realer Personen.
+
+ERGÄNZUNG: Die Lerncafé-Freizeitaktivitäten sind im abgeschlossenen
+Projektrückblick dokumentiert (lerncafe.html#aktivitaeten).

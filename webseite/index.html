@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#18120f" name="theme-color"/>
+<title>Academia Berlin e.V. – Mentoring und Jugendarbeit in Berlin</title>
+<meta content="Mentoring, Lernhilfe, Freizeit und Beratung für Kinder, Jugendliche, Studierende und Familien in Berlin. Lerne Academia Berlin e.V. kennen." name="description"/>
+<link href="assets/icon.png" rel="icon" type="image/png"/>
+<link as="image" href="assets/leben-stadt.webp" rel="preload"/>
+<link as="font" crossorigin="" href="assets/dm.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="assets/caveat.ttf" rel="preload" type="font/ttf"/>
+<link href="style.css" rel="stylesheet"/>
+<link href="seiten.css" rel="stylesheet"/>
+<script defer="" src="texte.js"></script>
+<script defer="" src="main.js"></script>
+<link href="navigator.css" rel="stylesheet"/><script defer="" src="navigator.js"></script><link href="cafe.css" rel="stylesheet"/><script defer="" src="finder.js"></script><link rel="stylesheet" href="weiter.css"><script defer src="weiter.js"></script><link rel="stylesheet" href="magazin.css"></head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 4l8 8-8 8"></path></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4.3" ry="10"></ellipse><path d="M2 12h20"></path></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"></path></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect height="19" rx="5.6" width="19" x="2.5" y="2.5"></rect><circle cx="12" cy="12" r="4.4"></circle><circle cx="17.8" cy="6.4" r=".6"></circle></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect height="13" rx="2" width="13" x="8" y="8"></rect><path d="M4.6 16H4a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 4 2.5h11A1.5 1.5 0 0 1 16.5 4v.6"></path></symbol>
+</svg>
+<a class="skip" data-t="skip" href="#angebote">Zu den Angeboten</a>
+<header>
+<a aria-label="Academia Berlin – Startseite" class="brand" href="index.html"><img alt="Academia Berlin" height="65" src="assets/logo.png" width="250"/></a>
+<div aria-label="Themen" class="triggers" role="group"></div>
+<div class="tools"><a aria-label="Suche" class="lookup" href="uebersicht.html"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"></path></svg></a>
+<div class="language">
+<button aria-controls="langs" aria-expanded="false" aria-label="Sprache" id="lang"><svg class="ico"><use href="#globe"></use></svg><span>DE</span><svg class="ico"><use href="#down"></use></svg></button>
+<div hidden="" id="langs"><button lang="de">Deutsch</button><button lang="tr">Türkçe</button><button lang="en">English</button></div>
+</div>
+<a class="btn join" href="#mitmachen"><span data-t="join">Mitmachen</span><svg class="ico"><use href="#up"></use></svg></a>
+<button aria-controls="nav" aria-expanded="false" aria-label="Menü" id="menu"><i></i><i></i></button>
+</div>
+<div aria-label="Hauptnavigation" hidden="" id="nav" role="navigation">
+<div class="navhead"><a class="homeLink" href="index.html">Startseite</a>
+<div class="quick"><input aria-label="Menü filtern" autocomplete="off" id="quick" placeholder="Thema finden …" type="search"/><span aria-live="polite" id="hits"></span></div>
+<a class="deep" href="uebersicht.html">Volltextsuche ↗</a>
+<button aria-label="Menü schließen" class="dismiss" type="button">×</button></div>
+<div class="navgrid"></div></div></header>
+<main>
+<section aria-label="Academia Berlin" class="hero" id="start">
+<div aria-hidden="true" class="scene">
+<div class="photographs">
+<img alt="" class="show" fetchpriority="high" src="assets/leben-stadt.webp"/>
+<img alt="" src="assets/leben-lernen.webp"/>
+<img alt="" src="assets/leben-sport.webp"/>
+</div>
+<div class="shade"></div>
+<canvas id="dust"></canvas>
+<svg class="plane" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 530 240">
+<path class="trail" d="M4 197C77 238 241 212 263 141C282 81 178 98 206 151C235 206 358 172 438 74" stroke="#fff9de" stroke-dasharray="9 11" stroke-width="2.7"></path>
+<g class="fold" stroke="#ffd039" stroke-width="5">
+<path d="M410 50Q470 25 521 10L477 99 453 68 437 86 439 62Z" fill="#ffd039" fill-opacity=".08"></path>
+<path d="M439 62 519 12 453 68M438 84l14-16" stroke-width="4"></path>
+</g>
+</svg>
+</div>
+<div aria-atomic="true" aria-live="polite" class="intro">
+<h1><span class="line">Dein Weg.</span>
+<span class="ink"><span>Dein Berlin.</span>
+<svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 540 37"><path d="M2 26Q55 13 151 8C252 2 405 -5 528 13L537 17 498 15 511 18Q248 5 41 34L22 33 31 30 6 33 15 30 0 31Z" fill="currentColor"></path><path d="M82 34Q227 13 405 17Q255 17 111 34L120 32Z" fill="currentColor"></path></svg>
+</span>
+</h1>
+<p>Mentoring, Bildung und Freizeit für junge Menschen mit Migrations- oder Fluchterfahrung in Berlin.</p>
+<div class="lcActions"><a class="btn primary" href="#angebote"><span>Angebote entdecken</span><svg class="ico"><use href="#arrow"></use></svg></a><button aria-haspopup="dialog" hidden="" id="findOffer" type="button"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M16 8l-2.5 5.5L8 16l2.5-5.5Z"></path></svg><span data-t="lcFind">Was passt zu mir?</span></button></div>
+</div>
+<div class="base">
+<a class="scroll" href="#ideen"><span class="mouse"></span><span data-t="scroll">Scrollen</span></a>
+<div class="controls">
+<span class="number">01</span><div class="track"><i></i></div><span class="muted">03</span>
+<button aria-label="Vorheriges Bild" class="circle prev"><svg class="ico"><use href="#arrow"></use></svg></button>
+<button aria-label="Nächstes Bild" class="circle next"><svg class="ico"><use href="#arrow"></use></svg></button>
+</div>
+</div>
+</section>
+<section class="block ideaHome" id="ideen"><div class="wrap ideaGrid"><div><div class="label" data-t="ideaLabel">Deine Stimme zählt</div><h2><span data-t="ideaHeading">Was willst du verändern?</span> <em>↗</em></h2><p data-t="ideaBody">Eine Projektidee, ein Wunsch für deine Freizeit oder etwas, bei dem du Unterstützung brauchst? Erzähl uns davon. Wir möchten mit dir überlegen, was wir gemeinsam realisieren können.</p><a class="btn" href="ideen.html" data-t="ideaCTA">Idee oder Bedarf teilen ↗</a></div><div class="ideaVisual"><img src="assets/leben-ideen.webp" alt="" loading="lazy"><div class="ideaSticker" data-t="ideaSticker">Deine Idee. Unser nächster Schritt.</div></div></div></section>
+<section class="block futureHome" id="zukunft"><div class="wrap"><div class="label" data-t="futureLabel">Zukunftswegweiser</div><h2 data-t="futureHead">Wo stehst du gerade?</h2><p data-t="futureIntro">Wähle deine aktuelle Lebensphase und entdecke passende Angebote von Academia Berlin.</p><div id="futureSteps" class="futureSteps" role="group" aria-label="Lebensphase wählen"></div><div id="futureResult" class="futureResult" aria-live="polite"></div><noscript><p><a href="angebote.html">Zu unseren Angeboten</a></p></noscript></div></section><section class="offers block" id="angebote">
+<div class="wrap">
+<div class="label" data-t="offers">Angebote</div>
+<h2 data-t="offerTitle">Was brauchst du gerade?</h2>
+<div aria-label="Angebote filtern" class="choose" role="group"><button aria-pressed="true" type="button">Alle Angebote</button><button aria-pressed="false" type="button">Schule</button><button aria-pressed="false" type="button">Freizeit</button><button aria-pressed="false" type="button">Studium</button><button aria-pressed="false" type="button">Familie</button></div><div class="catalog">
+<div><div class="list"></div><a class="page-link" data-t="explore" href="angebote.html">Alle Angebote ansehen ↗</a></div>
+<div aria-hidden="true" class="poster"><img alt="" src="assets/foto-lerncafe.webp"/><span></span></div>
+</div>
+</div>
+</section>
+<section class="club block" id="verein">
+<div class="wrap grid">
+<div><div class="label" data-t="about">Über uns</div><h2>Academia<br/>Berlin e.V.</h2></div>
+<div class="prose"><p data-t="history"></p><p data-t="values"></p><div class="sub-links"><a class="link" data-t="historyPage" href="ueber-uns.html">Über uns</a><a class="link" href="transparenz.html"><span data-t="transparency"></span><svg class="ico"><use href="#up"></use></svg></a></div></div>
+</div>
+</section>
+<section class="block home-news" id="berichte"><div class="wrap"><div class="label" data-t="reportTitle">Jahresberichte</div><h2 data-t="retrospect">Unser Jahr 2024</h2><div class="reportcards"><a href="bericht-sek-1.html" style="--tile:#ffcf3a"><span aria-hidden="true" class="sheetPhoto"><img alt="Jugendliche bei der Kameraarbeit im Filmworkshop" class="shot-film" loading="lazy" src="assets/foto-bericht-sek-1.webp"/></span><small>2024  /  01</small><strong data-t="sector0">Sekundarstufe I</strong><span data-t="headline0">Vom Fußballplatz zum Filmset</span><b aria-hidden="true">↗</b></a><a href="bericht-sek-2.html" style="--tile:#a9dcd1"><span aria-hidden="true" class="sheetPhoto"><img alt="Jugendliche an einer Gracht auf einer Bildungsreise" class="shot-amsterdam" loading="lazy" src="assets/foto-bericht-sek-2.webp"/></span><small>2024  /  02</small><strong data-t="sector1">Sekundarstufe II</strong><span data-t="headline1">Vor dem Abitur und darüber hinaus</span><b aria-hidden="true">↗</b></a><a href="bericht-uni.html" style="--tile:#c3baeb"><span aria-hidden="true" class="sheetPhoto"><img alt="Studierende lernen in einem Hochschulgebäude" class="shot-uni" loading="lazy" src="assets/foto-bericht-uni.webp"/></span><small>2024  /  03</small><strong data-t="sector2">Universität</strong><span data-t="headline2">Vom Studium in den Beruf</span><b aria-hidden="true">↗</b></a></div><div class="morepages"><a data-t="reportsLink" href="berichte.html">Alle Jahresberichte ↗</a><a data-t="finances" href="finanzen.html">Finanzen ↗</a><a data-t="flyers" href="veranstaltungen.html">Plakatarchiv ↗</a><a data-t="blog" href="beitraege.html">Vereinsblog ↗</a></div></div></section>
+<section class="involve block" id="mitmachen">
+<div class="wrap">
+<div class="label" data-t="join">Mitmachen</div>
+<h2 data-t="joinTitle"></h2>
+<div class="paths">
+<article><h3 data-t="participate"></h3><p data-t="participateText"></p><a class="btn" data-mail="participate"><span data-t="ask"></span><svg class="ico"><use href="#up"></use></svg></a></article>
+<article><h3 data-t="volunteer"></h3><p data-t="volunteerText"></p><a class="btn" data-mail="volunteer"><span data-t="volunteerCta"></span><svg class="ico"><use href="#up"></use></svg></a></article>
+</div>
+</div>
+</section>
+</main>
+<footer class="block" id="kontakt">
+<div class="wrap">
+<div class="label" data-t="contact">Kontakt</div>
+<div class="email"><a href="mailto:info@academiaberlin.de">info@academiaberlin.de</a><button aria-label="Adresse kopieren" class="circle" id="copyEmail" type="button"><svg class="ico"><use href="#copy"></use></svg></button><span role="status"></span></div>
+<div class="contacts">
+<address>Academia Berlin e.V.<br/>c/o VGE e.V.<br/>Anton-Wilhelm-Amo-Straße 34<br/>10117 Berlin</address>
+<a class="link" href="https://www.instagram.com/academiaberlin/" rel="noopener" target="_blank"><svg class="ico"><use href="#ig"></use></svg> Instagram <svg class="ico"><use href="#up"></use></svg></a>
+<a aria-label="Nach oben" class="circle top" href="#start"><svg class="ico"><use href="#arrow"></use></svg></a>
+</div>
+<div class="legal">
+<small>© Academia Berlin e.V.</small><small data-t="images"></small>
+<a data-t="transparency" href="transparenz.html"></a><a data-t="pages" href="uebersicht.html"></a><a data-t="charter" href="satzung.html"></a>
+<a data-t="imprint" href="impressum.html"></a>
+<a data-t="privacy" href="datenschutzerklaerung.html"></a>
+</div>
+</div>
+</footer>
+<noscript><p><a href="angebote.html">Hier findest du alle Angebote ohne JavaScript.</a></p></noscript>
+<dialog aria-labelledby="finderHead" id="finder"><div>
+<div class="paperLine"><span id="which"></span><button aria-label="Schließen" class="dismiss" id="finderClose">×</button></div>
+<h2 id="finderHead" tabindex="-1">Was passt zu dir?</h2>
+<div id="finderList"></div>
+<div class="paperLine"><button class="under" id="finderBack">Zurück</button><button class="under" id="finderReset">Neu starten</button></div></div></dialog></body>
+</html>

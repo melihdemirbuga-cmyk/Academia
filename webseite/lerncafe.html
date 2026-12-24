@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<html lang="de"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Lerncafé Mathe in Spandau · Academia Berlin e.V.</title><meta content="Abgeschlossener Projektrückblick auf das Lerncafé Mathe 2026 in Berlin-Spandau, mit interaktiven Matheübungen." name="description"/>
+<link href="assets/icon.png" rel="icon"/><link href="style.css" rel="stylesheet"/><link href="seiten.css" rel="stylesheet"/><script defer="" src="seiten.js"></script><link href="navigator.css" rel="stylesheet"/><script defer="" src="navigator.js"></script><link href="cafe.css" rel="stylesheet"/><script defer="" src="lerncafe.js"></script><link rel="stylesheet" href="weiter.css"><script defer src="weiter.js"></script><link rel="stylesheet" href="magazin.css"></head>
+<body class="inside lc26" style="--accent:#fdbea3"><a class="skip" href="#inhalt">Zum Inhalt</a><header class="subbar"><a aria-label="Academia Berlin – Startseite" class="brand" href="index.html"><img alt="Academia Berlin" height="65" src="assets/logo.png" width="250"/></a><div aria-label="Themen" class="triggers" role="group"></div><div class="tools"><a aria-label="Suche" class="lookup" href="uebersicht.html"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"></path></svg></a><a class="btn join" href="werde-aktiv.html">Mitmachen <span aria-hidden="true">↗</span></a><button aria-controls="nav" aria-expanded="false" aria-label="Menü" id="menu"><i></i><i></i></button></div><div aria-label="Hauptnavigation" hidden="" id="nav" role="navigation">
+<div class="navhead"><a class="homeLink" href="index.html">Startseite</a>
+<div class="quick"><input aria-label="Menü filtern" autocomplete="off" id="quick" placeholder="Thema finden …" type="search"/><span aria-live="polite" id="hits"></span></div>
+<a class="deep" href="uebersicht.html">Volltextsuche ↗</a>
+<button aria-label="Menü schließen" class="dismiss" type="button">×</button></div>
+<div class="navgrid"></div></div></header>
+<main id="inhalt">
+<div class="lcIntro"><div class="wide lcSplit">
+<div class="lcCopy">
+<div class="crumb"><a href="index.html">Start</a> / <a href="projekte.html">Projekte</a> / 2026</div>
+<h1>Lerncafé <em>Mathe</em></h1>
+<p>2026 haben Jugendliche in der Spandauer Altstadt gemeinsam gerechnet, Hausaufgaben bearbeitet und für Klassenarbeiten geübt. Das Projekt ist abgeschlossen.</p>
+<div class="lcNote">2026 · Abgeschlossen · 7.–12. Klasse</div>
+
+<small>Berlin-Spandau · Rückblick</small>
+<div class="lcActions"><a class="btn" href="projekte.html">Weitere Projekte ↗</a><a class="under" href="#aktivitaeten">Aktivitäten ↓</a><a class="under" href="#quiz">Mathe-Quiz ↓</a></div>
+</div>
+<div class="notebook" id="flug">
+<div class="paperLine"><b>Flugschule</b><span id="round">01 / 04</span></div>
+<p id="aim">Triff den Stern mit dem Papierflieger. Stelle die Gerade mit den beiden Reglern ein.</p>
+<svg aria-labelledby="graphTitle" class="graph" role="img" viewBox="0 0 420 252" xmlns="http://www.w3.org/2000/svg">
+<title id="graphTitle">Koordinatensystem mit einer veränderbaren Geraden und einem Stern als Zielpunkt</title>
+<defs><pattern height="42" id="graphpaper" patternUnits="userSpaceOnUse" width="42" x="0" y="0"><path d="M42 0H0V42" fill="none" stroke="#166189" stroke-opacity=".23" stroke-width="1.5"></path></pattern></defs>
+<rect fill="url(#graphpaper)" height="252" width="420"></rect>
+<path d="M0 126H415m-7-5 7 5-7 5M210 252V5m-5 7 5-7 5 7" fill="none" stroke="#26364a" stroke-width="1.5"></path>
+<g fill="#405368" font-size="13"><text x="400" y="146">x</text><text x="220" y="16">y</text><text x="197" y="142">0</text><text x="249" y="142">1</text><text x="195" y="88">1</text></g>
+<path d="M0 126L420 126" fill="none" id="flightpath" stroke="#1469aa" stroke-dasharray="7 7" stroke-linecap="round" stroke-width="3"></path>
+<circle cx="210" cy="126" fill="#1469aa" id="intercept" r="5"></circle>
+<g id="destination" transform="translate(336 42)"><path d="M0 -18L5 -6 18 -5 8 4 11 17 0 10 -11 17 -8 4 -18 -5 -5 -6Z" fill="#ffca26" stroke="#20201f" stroke-linejoin="round" stroke-width="2"></path></g>
+<g id="jet" stroke="#161923" stroke-linejoin="round" stroke-width="1.75" transform="translate(210 126)"><path d="M-31 -14L0 0 -31 14 -24 1Z" fill="#fff"></path><path d="M-24 1L0 0 -31 14Z" fill="#8bdacd"></path></g>
+</svg>
+<div class="paperLine formula"><span id="equation">y = 0</span><strong id="target">Ziel (3 | 2)</strong></div>
+<label>Steigung m <input id="slope" max="2" min="-2" step="0.5" type="range" value="0"/><span id="mVal">0</span></label>
+<label>Startwert b <input id="offset" max="2" min="-2" step="1" type="range" value="0"/><span id="bVal">0</span></label>
+<div class="paperLine"><button class="btn" id="launch">Losfliegen ↗</button><button class="under" id="hint">Tipp zeigen</button></div>
+<div aria-live="polite" class="explain" id="flightResult">Die Gerade startet bei x = 0 auf der Höhe b.</div>
+</div>
+</div></div>
+<section class="wide impact"><div><div class="label">Lerncafé 2026</div><h2>Rund <em>50</em> Menschen haben gemeinsam Mathe gelernt.</h2></div>
+<div><figure class="documentary"><img alt="Jugendliche lernen gemeinsam Mathematik" class="shot-mathe" loading="lazy" src="assets/foto-lerncafe.webp"/><figcaption>KI-generiertes Symbolbild</figcaption></figure><p>Im Lerncafé standen verständliche Rechenwege, gegenseitige Unterstützung und gemeinsames Lernen im Mittelpunkt. Das Spiel und das Quiz bleiben auch nach Projektende als digitale Übungen verfügbar.</p><a class="under" href="dokumente/lerncafe-2026.pdf" rel="noopener" target="_blank">Projektrückblick als PDF ansehen ↗</a></div></section>
+<section class="lcExperiences" id="aktivitaeten" aria-labelledby="lc-experiences-title">
+<div class="wide lcExperienceWrap">
+<div class="lcExperienceIntro">
+<div><span class="label">Lerncafé-Aktivitäten · Projektrückblick</span>
+<h2 id="lc-experiences-title">Gemeinsam gelernt.<br><em>Gemeinsam erlebt.</em></h2></div>
+<p>Zum Lerncafé gehörte mehr als Mathe: Als Abschluss des Projekts konnten die Jugendlichen, die im Lerncafé mitgewirkt hatten, kostenlos an gemeinsamen Freizeitaktivitäten teilnehmen.</p>
+</div>
+<div class="lcExperienceGrid">
+<article class="lcMemory lcMemoryKart">
+<figure><img src="assets/lerncafe-aktiv-kart.webp" width="745" height="489" alt="Helmtragende Jugendliche in Go-Karts auf einer Indoor-Kartbahn, von hinten fotografiert" loading="lazy" decoding="async"></figure>
+<div class="lcMemoryCopy"><h3>Go-Kart</h3><p>Auf der Kartbahn wurde aus dem gemeinsamen Lernen ein sportliches Erlebnis.</p></div>
+</article>
+<article class="lcMemory lcMemoryMosaic">
+<figure><img src="assets/lerncafe-aktiv-mosaik.webp" width="745" height="489" alt="Hände gestalten bunte Mosaiklampen an einem Werkstatttisch" loading="lazy" decoding="async"></figure>
+<div class="lcMemoryCopy"><h3>Mosaiklampen</h3><p>Im Orient Art Studio gestalteten die Teilnehmenden eigene Lampen aus buntem Mosaikglas.</p><a href="https://orientartstudio.de/mosaik-workshop-berlin/" target="_blank" rel="noopener noreferrer">Website des Orient Art Studios ↗</a></div>
+</article>
+<article class="lcMemory lcMemoryEscape">
+<figure><img src="assets/lerncafe-aktiv-escape.webp" width="745" height="489" alt="Jugendliche untersuchen Hinweise in einem detektivisch eingerichteten Escape Room" loading="lazy" decoding="async"></figure>
+<div class="lcMemoryCopy"><h3>Escape Room</h3><p>Beim Rätseln im Sherlock-Holmes-Stil waren Kombinationsgabe und Teamarbeit gefragt.</p></div>
+</article>
+<article class="lcMemory lcMemoryPaint">
+<figure><img src="assets/lerncafe-aktiv-paintball.webp" width="745" height="489" alt="Gruppe mit Schutzmasken und farbbespritzter Kleidung in einer Paintball-Freizeitanlage" loading="lazy" decoding="async"></figure>
+<div class="lcMemoryCopy"><h3>Paintball</h3><p>Ein gemeinsames Freizeit-Erlebnis mit Bewegung und Teamgeist.</p></div>
+</article>
+</div>
+<p class="lcMemoryCredit">Die Bilder sind KI-generierte Symbolbilder, keine Originalaufnahmen der Aktivitäten.</p>
+</div>
+</section>
+<section id="quiz"><div class="wide lcSplit">
+<div><div class="label">Mathe zum Ausprobieren</div><h2>Vier Fragen.<br/><em>Dein Tempo.</em></h2>
+<p>Wähle deine Klassenstufe. Du kannst jede Aufgabe noch einmal versuchen oder dir den Rechenweg ansehen.</p>
+<div aria-label="Klassenstufe" class="stages" role="group"><button aria-pressed="true">7–8</button><button aria-pressed="false">9–10</button><button aria-pressed="false">11–12</button></div>
+</div>
+<div class="quizPage"><div id="progress"></div><div aria-live="polite" id="problem"></div></div>
+</div></section>
+
+<noscript><div class="wide"><p>Für Spiel und Quiz ist JavaScript nötig. Schreib uns direkt an <a href="mailto:info@academiaberlin.de">info@academiaberlin.de</a>.</p></div></noscript>
+<section class="wide externalSection" id="empfehlungen"><div class="extHead"><div><span class="extLabel">Externe Empfehlungen</span><h2>Weiterlernen nach dem Projekt</h2><p>Diese Angebote kommen von anderen Einrichtungen. Aktuelle Details und Teilnahmebedingungen findest du direkt auf den verlinkten Seiten.</p></div></div><div class="recGrid"><article class="recCard"><small>Freizeit &amp; Lernen · Spandau</small><h3>Hausaufgabenhilfe · Stadtbibliothek</h3><p>Die Bibliothek bietet Jugendlichen der 7.–10. Klasse kostenfreie schulergänzende Unterstützung. Prüfe auf der Webseite die aktuellen Termine und mögliche Änderungen.</p><a href="https://www.berlin.de/stadtbibliothek-spandau/lesen-lernen/bildungsbruecken-schulergaenzende-foerderung/artikel.180917.php" target="_blank" rel="noopener noreferrer">Originalseite ↗</a></article><article class="recCard"><small>Freizeit &amp; Lernen · Spandau</small><h3>Stadtbibliothek Spandau</h3><p>Die Bibliothek hat Angebote zum Lesen und Lernen, etwa Lernförderung oder Leseveranstaltungen. Auf der Webseite findest du die aktuellen Programme der verschiedenen Standorte.</p><a href="https://www.berlin.de/stadtbibliothek-spandau/lesen-lernen/" target="_blank" rel="noopener noreferrer">Originalseite ↗</a></article></div><p class="recFoot">Stand der Recherche: 24.12.2026. Aktuelle Details auf den Originalseiten.</p></section></main><footer class="subfoot"><div class="wide"><div><a href="index.html">← Startseite</a> <a href="mailto:info@academiaberlin.de">info@academiaberlin.de</a></div><div><a class="" href="uebersicht.html">Suche</a><a class="" href="transparenz.html">Transparenz</a><a class="" href="berichte.html">Jahresberichte</a><a class="" href="finanzen.html">Finanzberichte</a><a class="" href="kontakt.html">Kontakt</a><a class="" href="impressum.html">Impressum</a><a class="" href="datenschutzerklaerung.html">Datenschutz</a></div><small>© Academia Berlin e.V. · Berlin</small></div></footer></body></html>
